@@ -1,0 +1,14 @@
+{
+  "services": [
+    {
+      "id": "discord",
+      "check": ["discord.com", "gateway.discord.gg", "cdn.discordapp.com", "media.discordapp.net", "discord.gg", "dl.discordapp.net", "updates.discord.com"],
+      "domains": ["discord.com", "discord.gg", "discordapp.com", "discordapp.net", "discord.media", "discordcdn.com", "discord.co", "discord.dev", "discord.new", "discord.gift", "discordstatus.com", "dis.gd"]
+    },
+    {
+      "id": "roblox",
+      "check": ["www.roblox.com", "apis.roblox.com", "auth.roblox.com", "clientsettingscdn.roblox.com", "setup.rbxcdn.com", "tr.rbxcdn.com"],
+      "domains": ["roblox.com", "rbxcdn.com", "rbxinfra.com", "rbxtrk.com", "robloxlabs.com", "arkoselabs.com"]
+    }
+  ]
+}

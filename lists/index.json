@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "revision": 2,
+  "date": "2026-12-15",
+  "files": {
+    "sites.json": "624c05d660278a93a864300c69ec3c2e0f907081922a46e9862a9b2005550ba1",
+    "ways.json": "c5b1dcb107a5d8b8b97cd49963bf0ec9266ac7c190f091746793410288e6bd22"
+  }
+}

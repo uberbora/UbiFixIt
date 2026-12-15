@@ -1,0 +1,262 @@
+{
+  "byedpi": [
+    {
+      "id": "win-split",
+      "name": "Split and reorder at the name (ByeDPI's Windows advice)",
+      "nameTr": "Adda böl ve yeniden sırala (ByeDPI'ın Windows önerisi)",
+      "args": ["--split", "1+s", "--disorder", "3+s", "--tlsrec", "1+s"]
+    },
+    {
+      "id": "chain",
+      "name": "Three methods, switching when one is cut",
+      "nameTr": "Üç yöntem, biri kesilince diğerine geçer",
+      "args": ["--split", "1+s", "--disorder", "3+s", "--auto=torst,ssl_err", "--tlsrec", "1+s", "--split", "1+s", "--disorder", "0+sm", "--auto=torst,ssl_err", "--disorder", "1", "--fake=-1", "--ttl", "8"]
+    },
+    {
+      "id": "mid-name",
+      "name": "Split in the middle of the name",
+      "nameTr": "Adın ortasından böl",
+      "args": ["--split", "1+s", "--disorder", "0+sm", "--tlsrec", "0+sm"]
+    },
+    {
+      "id": "oob",
+      "name": "Out-of-band byte inside the name",
+      "nameTr": "Adın içinde bant dışı bayt",
+      "args": ["--oob", "3+s", "--tlsrec", "1+s"]
+    },
+    {
+      "id": "disoob",
+      "name": "Reordered out-of-band byte",
+      "nameTr": "Yeniden sıralanmış bant dışı bayt",
+      "args": ["--split", "1+s", "--disoob", "3+s", "--tlsrec", "1+s"]
+    },
+    {
+      "id": "fake-8",
+      "name": "Decoy packet that dies after 8 hops",
+      "nameTr": "8 atlamadan sonra ölen sahte paket",
+      "args": ["--disorder", "1", "--fake=-1", "--ttl", "8", "--tlsrec", "1+s"]
+    },
+    {
+      "id": "fake-5",
+      "name": "Decoy packet that dies after 5 hops",
+      "nameTr": "5 atlamadan sonra ölen sahte paket",
+      "args": ["--disorder", "1", "--fake=-1", "--ttl", "5", "--tlsrec", "1+s"]
+    }
+  ],
+  "zapret2": [
+    {
+      "id": "split-overlap",
+      "asns": [9121, 34984, 16135, 15897],
+      "source": "SplitWire-Turkey 1.5.7 zapret2 preset (Turk Telekom, Superonline, Kablonet, Turkcell and Vodafone mobile)",
+      "args": ["--payload=tls_client_hello", "--lua-desync=multidisorder:pos=2:seqovl=1"]
+    },
+    {
+      "id": "fake-ttl4",
+      "asns": [9121],
+      "source": "SplitWire-Turkey 1.5.7 zapret 1 preset for Turk Telekom (decoy with TTL 4), written for zapret2",
+      "args": ["--payload=tls_client_hello", "--lua-desync=fake:blob=fake_default_tls:ip_ttl=4"]
+    },
+    {
+      "id": "fake-split-ttl5",
+      "asns": [15924],
+      "source": "SplitWire-Turkey 1.5.7 zapret2 preset (Vodafone)",
+      "args": ["--payload=tls_client_hello", "--lua-desync=multisplit:blob=fake_default_tls:ip_ttl=5:pos=2:nodrop:repeats=1"]
+    },
+    {
+      "id": "fake-zero-ttl5",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 zapret2 preset (Turk Telekom mobile)",
+      "args": ["--payload=tls_client_hello", "--lua-desync=fake:blob=0x00000000:ip_ttl=5:repeats=1"]
+    },
+    {
+      "id": "fake-md5-disorder",
+      "asns": [],
+      "source": "bol-van zapret-win-bundle preset2_example (MIT)",
+      "args": ["--payload=tls_client_hello", "--lua-desync=fake:blob=fake_default_tls:tcp_md5:tcp_seq=-10000:repeats=6", "--lua-desync=multidisorder:pos=midsld"]
+    },
+    {
+      "id": "oob-b",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 zapret2 preset (Standart)",
+      "args": ["--in-range=-s1", "--lua-desync=oob:urp=b"]
+    },
+    {
+      "id": "oob-0",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 zapret2 preset (Alternatif 1)",
+      "args": ["--in-range=-s1", "--lua-desync=oob:urp=0"]
+    }
+  ],
+  "zapret1": [
+    {
+      "id": "tt-fake-ttl4",
+      "asns": [9121, 47524],
+      "source": "SplitWire-Turkey 1.5.7 zapret preset Turk Telekom (also Kablonet)",
+      "args": ["--dpi-desync=fake", "--dpi-desync-ttl=4"]
+    },
+    {
+      "id": "tt-fake-ttl3",
+      "asns": [9121],
+      "source": "SplitWire-Turkey 1.5.7 zapret preset Turk Telekom Alternatif",
+      "args": ["--dpi-desync=fake", "--dpi-desync-ttl=3"]
+    },
+    {
+      "id": "so-fake-md5",
+      "asns": [34984],
+      "source": "SplitWire-Turkey 1.5.7 zapret preset SuperOnline",
+      "args": ["--dpi-desync=fake", "--dpi-desync-fooling=md5sig"]
+    },
+    {
+      "id": "so-fake-md5-ttl3",
+      "asns": [34984],
+      "source": "SplitWire-Turkey 1.5.7 zapret preset SuperOnline Alternatif",
+      "args": ["--dpi-desync=fake", "--dpi-desync-fooling=md5sig", "--dpi-desync-ttl=3"]
+    },
+    {
+      "id": "hotspot-autottl",
+      "asns": [16135],
+      "source": "SplitWire-Turkey 1.5.7 zapret preset Turkcell Hotspot",
+      "args": ["--dpi-desync=fake", "--dpi-desync-ttl=1", "--dpi-desync-autottl=3"]
+    },
+    {
+      "id": "multisplit-2",
+      "asns": [15897],
+      "source": "SplitWire-Turkey 1.5.7 zapret preset Vodafone Hotspot",
+      "args": ["--dpi-desync=multisplit", "--dpi-desync-split-pos=2"]
+    }
+  ],
+  "goodbyedpi": [
+    {
+      "id": "mode5-ttl5",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 GoodbyeDPI preset Standart (without its DNS part)",
+      "args": ["-5", "--set-ttl", "5"]
+    },
+    {
+      "id": "ttl3",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 GoodbyeDPI preset Alternatif",
+      "args": ["--set-ttl", "3"]
+    },
+    {
+      "id": "mode5",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 GoodbyeDPI preset Alternatif 2",
+      "args": ["-5"]
+    },
+    {
+      "id": "mode9",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 GoodbyeDPI preset Alternatif 6 (also blocks QUIC, so browsers use normal connections)",
+      "args": ["-9"]
+    },
+    {
+      "id": "mode6",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 GoodbyeDPI preset Alternatif 7",
+      "args": ["-6"]
+    },
+    {
+      "id": "mode7",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 GoodbyeDPI preset Alternatif 8",
+      "args": ["-7"]
+    },
+    {
+      "id": "mode8",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 GoodbyeDPI preset Alternatif 9",
+      "args": ["-8"]
+    },
+    {
+      "id": "mode5-ttl3",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 GoodbyeDPI preset -5 with --set-ttl 3",
+      "args": ["-5", "--set-ttl", "3"]
+    },
+    {
+      "id": "mode6-ttl3",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 GoodbyeDPI preset -6 with --set-ttl 3",
+      "args": ["-6", "--set-ttl", "3"]
+    },
+    {
+      "id": "mode7-ttl3",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 GoodbyeDPI preset -7 with --set-ttl 3",
+      "args": ["-7", "--set-ttl", "3"]
+    },
+    {
+      "id": "mode8-ttl3",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 GoodbyeDPI preset -8 with --set-ttl 3",
+      "args": ["-8", "--set-ttl", "3"]
+    },
+    {
+      "id": "mode5-ttl4",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 GoodbyeDPI preset -5 with --set-ttl 4",
+      "args": ["-5", "--set-ttl", "4"]
+    },
+    {
+      "id": "mode6-ttl4",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 GoodbyeDPI preset -6 with --set-ttl 4",
+      "args": ["-6", "--set-ttl", "4"]
+    },
+    {
+      "id": "mode7-ttl4",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 GoodbyeDPI preset -7 with --set-ttl 4",
+      "args": ["-7", "--set-ttl", "4"]
+    },
+    {
+      "id": "mode8-ttl4",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 GoodbyeDPI preset -8 with --set-ttl 4",
+      "args": ["-8", "--set-ttl", "4"]
+    },
+    {
+      "id": "mode5-ttl7",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 GoodbyeDPI preset -5 with --set-ttl 7",
+      "args": ["-5", "--set-ttl", "7"]
+    },
+    {
+      "id": "mode6-ttl7",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 GoodbyeDPI preset -6 with --set-ttl 7",
+      "args": ["-6", "--set-ttl", "7"]
+    },
+    {
+      "id": "mode7-ttl7",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 GoodbyeDPI preset -7 with --set-ttl 7",
+      "args": ["-7", "--set-ttl", "7"]
+    },
+    {
+      "id": "mode8-ttl7",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 GoodbyeDPI preset -8 with --set-ttl 7",
+      "args": ["-8", "--set-ttl", "7"]
+    },
+    {
+      "id": "mode9-ttl3",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 GoodbyeDPI preset -9 with --set-ttl 3",
+      "args": ["-9", "--set-ttl", "3"]
+    },
+    {
+      "id": "mode9-ttl4",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 GoodbyeDPI preset -9 with --set-ttl 4",
+      "args": ["-9", "--set-ttl", "4"]
+    },
+    {
+      "id": "mode9-ttl7",
+      "asns": [],
+      "source": "SplitWire-Turkey 1.5.7 GoodbyeDPI preset -9 with --set-ttl 7",
+      "args": ["-9", "--set-ttl", "7"]
+    }
+  ]
+}
