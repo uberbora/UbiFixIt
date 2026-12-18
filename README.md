@@ -8,7 +8,10 @@
 - **Install:** popular apps (browsers, Discord, Steam, 7-Zip, VLC and more) in one go, and updates for the ones you have.
 - **Debloat:** removes ads, suggestions, Copilot and the built-in apps you never use, in four levels; the fourth, "Old PC", makes an old or slow PC lighter. Each change says what you give up.
 - **Tweaks:** 100+ settings such as the classic right-click menu, End task on the taskbar, dark mode, file extensions and privacy options.
-- **Network:** fixes blocked Discord and Roblox with **Fix it** — encrypted DNS first, then packet reshaping (ByeDPI, zapret2, zapret, GoodbyeDPI), asking before the deeper steps. When a network blocks name lookups, it runs its own local DNS so apps can still connect, and **Fix my connection** on the Home page gets you back online when a sign-in page or forced DNS breaks things. Tick **Also fix the websites in my browser** to fix blocked sites in Chrome, Edge, Firefox, Opera, Brave and Vivaldi too. If an app still fails, **Still not working?** tries the next way. **Scan** writes a file you can send.
+- **Network:** fixes blocked Discord and Roblox with **Fix it** — encrypted DNS first, then packet reshaping (ByeDPI, zapret2, zapret, GoodbyeDPI), asking before the deeper steps. When a network blocks name lookups, it runs its own local DNS so apps can still connect, and **Fix my connection** on the Home page gets you back online when a sign-in page or forced DNS breaks things. Tick **Also fix the websites in my browser** to fix blocked sites in Chrome, Edge, Firefox, Opera, Brave and Vivaldi too. If an app still fails, **Still not working?** tries the next way. **Scan** writes a file you can send, and tells you when another unblocking tool is in the way.
+- **Sites:** tick blocked sites such as Wattpad, Bitly and Pastebin, see which ones are closed on your connection, or press **A site does not open right** and UbiFixIt finds the site's blocked addresses by itself (Network → Sites).
+- **Repairs:** no sound, Bluetooth, a stuck printer or a stuck Windows Update. It looks first, tries one thing at a time and asks whether it worked.
+- **Phone:** opens Discord and Roblox on an Android phone over a USB cable, without root, and installs or updates them where Google Play doesn't offer them (Settings → Advanced tools).
 - **Security:** runs Microsoft Defender scans and updates and checks the firewall, SmartScreen and more. It never turns any protection off.
 - **Macro:** record and play macros, plus an auto clicker and hotkeys (Settings → Advanced tools).
 - **Profiles:** save how this PC is set up and set up another PC from it (Settings → Advanced tools).
@@ -40,6 +43,6 @@ Problems or ideas: **uberyastudios@gmail.com**. In the app, **Report issue** in 
 
 ## Third-party tools
 
-UbiFixIt includes or downloads these official tools, each under its own licence (see `engines\THIRD-PARTY-NOTICES.txt` in the app folder): ByeDPI, zapret2, zapret, GoodbyeDPI, WinDivert, DnsCrypt-Proxy, ProxiFyre, Windows Packet Filter and Cloudflare WARP (only when you choose it).
+UbiFixIt includes or downloads these official tools, each under its own licence (see `engines\THIRD-PARTY-NOTICES.txt` in the app folder): ByeDPI, zapret2, zapret, GoodbyeDPI, WinDivert, DnsCrypt-Proxy, ProxiFyre, Windows Packet Filter, Cloudflare WARP (only when you choose it), and for the Phone page Google's Android platform tools and ByeByeDPI (downloaded only when you use it).
 
 © UberyaStudios

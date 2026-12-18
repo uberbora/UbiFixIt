@@ -1,0 +1,311 @@
+{
+  "version": 1,
+  "sites": [
+    {
+      "id": "wattpad",
+      "name": "Wattpad",
+      "group": "stories",
+      "check": [
+        "www.wattpad.com"
+      ],
+      "domains": [
+        "wattpad.com",
+        "w.tt"
+      ]
+    },
+    {
+      "id": "newgrounds",
+      "name": "Newgrounds",
+      "group": "stories",
+      "check": [
+        "www.newgrounds.com"
+      ],
+      "domains": [
+        "newgrounds.com",
+        "ngfiles.com"
+      ]
+    },
+    {
+      "id": "bitly",
+      "name": "Bitly",
+      "group": "links",
+      "check": [
+        "bitly.com",
+        "bit.ly"
+      ],
+      "domains": [
+        "bitly.com",
+        "bit.ly"
+      ]
+    },
+    {
+      "id": "cuttly",
+      "name": "Cuttly",
+      "group": "links",
+      "check": [
+        "cutt.ly"
+      ],
+      "domains": [
+        "cutt.ly"
+      ]
+    },
+    {
+      "id": "pastebin",
+      "name": "Pastebin",
+      "group": "links",
+      "check": [
+        "pastebin.com"
+      ],
+      "domains": [
+        "pastebin.com"
+      ]
+    },
+    {
+      "id": "archive-today",
+      "name": "archive.today",
+      "group": "links",
+      "check": [
+        "archive.ph"
+      ],
+      "domains": [
+        "archive.today",
+        "archive.ph",
+        "archive.is",
+        "archive.li",
+        "archive.vn",
+        "archive.md",
+        "archive.fo"
+      ]
+    },
+    {
+      "id": "netlify",
+      "name": "Netlify",
+      "group": "links",
+      "check": [
+        "www.netlify.com",
+        "app.netlify.com"
+      ],
+      "domains": [
+        "netlify.com",
+        "netlify.app"
+      ]
+    },
+    {
+      "id": "duckdns",
+      "name": "Duck DNS",
+      "group": "links",
+      "check": [
+        "www.duckdns.org"
+      ],
+      "domains": [
+        "duckdns.org"
+      ]
+    },
+    {
+      "id": "dw",
+      "name": "Deutsche Welle",
+      "group": "news",
+      "check": [
+        "www.dw.com"
+      ],
+      "domains": [
+        "dw.com"
+      ]
+    },
+    {
+      "id": "voa",
+      "name": "Voice of America",
+      "group": "news",
+      "check": [
+        "www.voanews.com"
+      ],
+      "domains": [
+        "voanews.com",
+        "amerikaninsesi.com"
+      ]
+    },
+    {
+      "id": "airalo",
+      "name": "Airalo (eSIM)",
+      "group": "travel",
+      "check": [
+        "www.airalo.com"
+      ],
+      "domains": [
+        "airalo.com"
+      ]
+    },
+    {
+      "id": "holafly",
+      "name": "Holafly (eSIM)",
+      "group": "travel",
+      "check": [
+        "esim.holafly.com"
+      ],
+      "domains": [
+        "holafly.com"
+      ]
+    },
+    {
+      "id": "saily",
+      "name": "Saily (eSIM)",
+      "group": "travel",
+      "check": [
+        "saily.com"
+      ],
+      "domains": [
+        "saily.com"
+      ]
+    },
+    {
+      "id": "nomad",
+      "name": "Nomad (eSIM)",
+      "group": "travel",
+      "check": [
+        "www.getnomad.app"
+      ],
+      "domains": [
+        "getnomad.app"
+      ]
+    },
+    {
+      "id": "protonvpn",
+      "name": "Proton VPN",
+      "group": "travel",
+      "check": [
+        "protonvpn.com"
+      ],
+      "domains": [
+        "protonvpn.com"
+      ]
+    },
+    {
+      "id": "surfshark",
+      "name": "Surfshark",
+      "group": "travel",
+      "check": [
+        "surfshark.com"
+      ],
+      "domains": [
+        "surfshark.com"
+      ]
+    },
+    {
+      "id": "nordvpn",
+      "name": "NordVPN",
+      "group": "travel",
+      "check": [
+        "nordvpn.com"
+      ],
+      "domains": [
+        "nordvpn.com"
+      ]
+    },
+    {
+      "id": "expressvpn",
+      "name": "ExpressVPN",
+      "group": "travel",
+      "check": [
+        "www.expressvpn.com"
+      ],
+      "domains": [
+        "expressvpn.com"
+      ]
+    },
+    {
+      "id": "pornhub",
+      "name": "Pornhub",
+      "group": "adult",
+      "check": [
+        "www.pornhub.com"
+      ],
+      "domains": [
+        "pornhub.com",
+        "phncdn.com"
+      ]
+    },
+    {
+      "id": "xvideos",
+      "name": "XVideos",
+      "group": "adult",
+      "check": [
+        "www.xvideos.com"
+      ],
+      "domains": [
+        "xvideos.com",
+        "xvideos-cdn.com"
+      ]
+    },
+    {
+      "id": "xnxx",
+      "name": "XNXX",
+      "group": "adult",
+      "check": [
+        "www.xnxx.com"
+      ],
+      "domains": [
+        "xnxx.com",
+        "xnxx-cdn.com"
+      ]
+    },
+    {
+      "id": "xhamster",
+      "name": "xHamster",
+      "group": "adult",
+      "check": [
+        "xhamster.com"
+      ],
+      "domains": [
+        "xhamster.com",
+        "xhcdn.com"
+      ]
+    },
+    {
+      "id": "redtube",
+      "name": "RedTube",
+      "group": "adult",
+      "check": [
+        "www.redtube.com"
+      ],
+      "domains": [
+        "redtube.com",
+        "rdtcdn.com"
+      ]
+    },
+    {
+      "id": "youporn",
+      "name": "YouPorn",
+      "group": "adult",
+      "check": [
+        "www.youporn.com"
+      ],
+      "domains": [
+        "youporn.com",
+        "ypncdn.com"
+      ]
+    },
+    {
+      "id": "onlyfans",
+      "name": "OnlyFans",
+      "group": "adult",
+      "check": [
+        "onlyfans.com"
+      ],
+      "domains": [
+        "onlyfans.com"
+      ]
+    },
+    {
+      "id": "grindr",
+      "name": "Grindr",
+      "group": "adult",
+      "check": [
+        "www.grindr.com"
+      ],
+      "domains": [
+        "grindr.com",
+        "grindr.mobi"
+      ]
+    }
+  ]
+}
