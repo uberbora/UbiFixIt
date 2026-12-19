@@ -52,7 +52,7 @@
     },
     {
       "id": "fake-ttl4",
-      "asns": [9121],
+      "asns": [],
       "source": "SplitWire-Turkey 1.5.7 zapret 1 preset for Turk Telekom (decoy with TTL 4), written for zapret2",
       "args": ["--payload=tls_client_hello", "--lua-desync=fake:blob=fake_default_tls:ip_ttl=4"]
     },
@@ -90,19 +90,19 @@
   "zapret1": [
     {
       "id": "tt-fake-ttl4",
-      "asns": [9121, 47524],
+      "asns": [47524],
       "source": "SplitWire-Turkey 1.5.7 zapret preset Turk Telekom (also Kablonet)",
       "args": ["--dpi-desync=fake", "--dpi-desync-ttl=4"]
     },
     {
       "id": "tt-fake-ttl3",
-      "asns": [9121],
+      "asns": [],
       "source": "SplitWire-Turkey 1.5.7 zapret preset Turk Telekom Alternatif",
       "args": ["--dpi-desync=fake", "--dpi-desync-ttl=3"]
     },
     {
       "id": "so-fake-md5",
-      "asns": [34984],
+      "asns": [34984, 9121],
       "source": "SplitWire-Turkey 1.5.7 zapret preset SuperOnline",
       "args": ["--dpi-desync=fake", "--dpi-desync-fooling=md5sig"]
     },
@@ -114,7 +114,7 @@
     },
     {
       "id": "hotspot-autottl",
-      "asns": [16135],
+      "asns": [16135, 9121],
       "source": "SplitWire-Turkey 1.5.7 zapret preset Turkcell Hotspot",
       "args": ["--dpi-desync=fake", "--dpi-desync-ttl=1", "--dpi-desync-autottl=3"]
     },

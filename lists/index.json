@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "revision": 3,
-  "date": "2026-12-18",
+  "revision": 4,
+  "date": "2026-12-19",
   "files": {
     "sites.json": "624c05d660278a93a864300c69ec3c2e0f907081922a46e9862a9b2005550ba1",
-    "ways.json": "c5b1dcb107a5d8b8b97cd49963bf0ec9266ac7c190f091746793410288e6bd22",
+    "ways.json": "cd266a3390426b5634899317a7e9e18f9ad983db11d273507bd5976b6c04176a",
     "packs.json": "b27e35f6d1bf3afd771ed376652d92f9ab7e0718a0342f542833982ae0ba4dee"
   }
 }
